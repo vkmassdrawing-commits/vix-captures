@@ -1,0 +1,11 @@
+# Keep the original multi-megabyte photos out of the Docker build context.
+# Only the optimized assets/ versions are shipped to production.
+IMG_20251019_090917.png
+IMG_20251213_115140.png
+IMG20250804102717.jpg
+IMG20250817172558.jpg
+IMG20251208124510.jpg
+OplusInfoCollection_251213112001058.png
+Picsart_25-12-30_21-09-30-937.png
+Picsart_25-12-14_21-00-54-609.jpg
+README.md

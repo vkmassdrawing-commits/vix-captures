@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Thank you — your portrait commission request has been received by Vix Draws World." />
+    <meta name="theme-color" content="#faf5ec" />
+    <title>Thank You — Vix Draws World x</title>
+    <link rel="icon" type="image/png" href="assets/img/favicon-64.png" />
+    <link rel="apple-touch-icon" href="assets/img/mark-192.png" />
+    <link rel="preload" href="assets/fonts/cormorantgaramond-normal-300-600.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="assets/fonts/lato-normal-400.woff2" as="font" type="font/woff2" crossorigin />
+    <style>
+      /* SELF-HOSTED FONTS (first-party = faster, no third-party dependency) */
+      @font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:300 600;font-display:swap;src:url('assets/fonts/cormorantgaramond-italic-300-600.woff2') format('woff2');}
+      @font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:300 600;font-display:swap;src:url('assets/fonts/cormorantgaramond-normal-300-600.woff2') format('woff2');}
+      @font-face{font-family:'Lato';font-style:normal;font-weight:300;font-display:swap;src:url('assets/fonts/lato-normal-300.woff2') format('woff2');}
+      @font-face{font-family:'Lato';font-style:normal;font-weight:400;font-display:swap;src:url('assets/fonts/lato-normal-400.woff2') format('woff2');}
+      @font-face{font-family:'Lato';font-style:normal;font-weight:700;font-display:swap;src:url('assets/fonts/lato-normal-700.woff2') format('woff2');}
+      :root {
+        --ink: #0c0a07;
+        --ink-2: #14110b;
+        --gold: #8a6225;
+        --gold-2: #c9a45a;
+        --gold-deep: #6f4f18;
+        --cream: #f6efe2;
+        --paper: #fbf7ef;
+        --card: #fffdf8;
+        --text: #100e0a;
+        --muted: #4a4238;
+        --line: rgba(201,168,106,0.28);
+        --line-soft: rgba(32,26,17,0.08);
+        --shadow: 0 30px 70px -28px rgba(0,0,0,0.5), 0 10px 24px -14px rgba(0,0,0,0.22);
+        --ease: cubic-bezier(.22,.68,0,1);
+        --display: 'Cormorant Garamond', Georgia, serif;
+      }
+      * { margin:0; padding:0; box-sizing:border-box; }
+      body { font-family:'Lato',sans-serif; color:var(--text); min-height:100vh; display:flex; flex-direction:column; background:var(--paper); }
+      body::before { content:""; position:fixed; inset:0; z-index:-2; background:url('assets/img/bg-1600.jpg') center/cover no-repeat; background-image:-webkit-image-set(url('assets/img/bg-1600.webp') type('image/webp'), url('assets/img/bg-1600.jpg') type('image/jpeg')); background-image:image-set(url('assets/img/bg-1600.webp') type('image/webp'), url('assets/img/bg-1600.jpg') type('image/jpeg')); filter:saturate(.78) brightness(1.0); transform:translateZ(0); }
+      body::after { content:""; position:fixed; inset:0; z-index:-1; background:linear-gradient(180deg, rgba(250,245,236,0.46) 0%, rgba(250,245,236,0.26) 40%, rgba(250,245,236,0.50) 100%); }
+      @media (max-width: 768px) { body::before { background-image:url('assets/img/bg-960.jpg'); background-image:-webkit-image-set(url('assets/img/bg-960.webp') type('image/webp'), url('assets/img/bg-960.jpg') type('image/jpeg')); background-image:image-set(url('assets/img/bg-960.webp') type('image/webp'), url('assets/img/bg-960.jpg') type('image/jpeg')); } }
+
+      nav { background:rgba(250,245,236,0.8); -webkit-backdrop-filter:blur(12px); backdrop-filter:blur(12px); padding:14px 40px; display:flex; align-items:center; gap:16px; border-bottom:1px solid var(--line-soft); }
+      .logo { display:inline-flex; background:#fff; border:1px solid var(--line); border-radius:14px; padding:3px; box-shadow:0 8px 18px -12px rgba(64,46,18,.5); }
+      .logo img { width:42px; height:42px; object-fit:cover; border-radius:11px; display:block; }
+      nav .brand { font-family:var(--display); font-weight:500; color:var(--ink); font-size:1.25rem; letter-spacing:.2em; }
+      nav .brand em { font-style:italic; color:var(--gold); }
+
+      .wrap { flex:1; display:flex; justify-content:center; align-items:center; padding:64px 20px; }
+      .card { background:linear-gradient(150deg,rgba(255,255,255,0.30),rgba(255,255,255,0.07)); -webkit-backdrop-filter:blur(28px) saturate(170%); backdrop-filter:blur(28px) saturate(170%); border-radius:28px; box-shadow:0 40px 80px -40px rgba(64,46,18,.45), inset 0 1px 0 rgba(255,255,255,.7); border:1px solid rgba(255,255,255,.55); padding:56px 50px; max-width:600px; width:100%; text-align:center; position:relative; overflow:hidden; }
+      .card::before { content:""; position:absolute; inset:0; border-radius:inherit; pointer-events:none; background:radial-gradient(circle at 100% 0%,rgba(200,164,92,.18),transparent 58%), linear-gradient(150deg,rgba(255,255,255,.30),rgba(255,255,255,.01) 60%); }
+      .card > * { position:relative; z-index:1; }
+
+      .check-circle { width:88px; height:88px; background:linear-gradient(135deg,var(--gold-2),var(--gold) 60%,var(--gold-deep)); border-radius:50%; display:flex; justify-content:center; align-items:center; margin:0 auto 28px; box-shadow:0 16px 34px -14px rgba(154,117,54,.9), inset 0 1px 0 rgba(255,255,255,.5); animation:pop .55s var(--ease); }
+      @keyframes pop { 0%{transform:scale(0);opacity:0} 70%{transform:scale(1.12)} 100%{transform:scale(1);opacity:1} }
+      .check-circle svg { width:42px; height:42px; stroke:var(--ink); stroke-width:2.5; fill:none; }
+
+      h1 { font-family:var(--display); font-weight:300; font-size:2.9rem; color:var(--ink); margin-bottom:12px; line-height:1.05; }
+      h1 em { font-style:italic; color:var(--gold-deep); }
+      .sub { font-size:.72rem; color:var(--gold-deep); letter-spacing:.26em; text-transform:uppercase; font-weight:700; margin-bottom:24px; }
+      .divider { width:56px; height:2px; background:linear-gradient(90deg,var(--gold-deep),var(--gold-2)); margin:0 auto 26px; border-radius:2px; }
+
+      .lang-row { display:flex; justify-content:center; gap:10px; margin-bottom:26px; }
+      .lang-btn { padding:8px 22px; border:1px solid var(--line); background:transparent; color:var(--gold-deep); border-radius:999px; cursor:pointer; font-weight:700; font-size:.72rem; letter-spacing:.14em; text-transform:uppercase; font-family:'Lato',sans-serif; transition:background .25s, color .25s, border-color .25s; }
+      .lang-btn.on { background:var(--ink); color:var(--gold-2); border-color:var(--ink); }
+
+      .msg { color:var(--muted); line-height:1.85; font-size:1rem; margin-bottom:12px; }
+      .msg strong { color:var(--ink); }
+
+      .contact-box { background:rgba(255,255,255,.42); -webkit-backdrop-filter:blur(10px) saturate(150%); backdrop-filter:blur(10px) saturate(150%); border:1px solid rgba(255,255,255,.65); border-radius:16px; padding:20px; margin:26px 0; box-shadow:inset 0 1px 0 rgba(255,255,255,.7); }
+      .contact-box p { font-size:.9rem; color:var(--muted); margin-bottom:9px; }
+      .contact-box p:last-child { margin-bottom:0; }
+      .contact-box a { color:var(--gold-deep); font-weight:700; text-decoration:none; }
+      .contact-box a:hover { text-decoration:underline; }
+
+      .back-btn { position:relative; overflow:hidden; display:inline-block; margin-top:8px; background:var(--ink); color:var(--cream); padding:15px 38px; border-radius:999px; text-decoration:none; font-weight:700; letter-spacing:.16em; font-size:.76rem; text-transform:uppercase; box-shadow:0 16px 30px -18px rgba(20,16,9,.9); transition:transform .2s var(--ease), background .3s; }
+      .back-btn::after { content:""; position:absolute; top:-20%; left:-140%; width:55%; height:140%; pointer-events:none; background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent); transform:skewX(-22deg); transition:left .65s var(--ease); }
+      .back-btn:hover::after { left:150%; }
+      .back-btn:hover { background:var(--gold-deep); color:#fff; transform:translateY(-2px); }
+      .back-btn:active { transform:translateY(1px); }
+
+      footer { background:linear-gradient(180deg,rgba(243,235,220,.4),var(--paper-2, #f3ebdc)); color:var(--muted); padding:26px; text-align:center; font-size:.78rem; border-top:1px solid var(--line-soft); }
+      footer a { color:var(--gold-deep); text-decoration:none; }
+      footer a:hover { text-decoration:underline; }
+
+      /* PAGE ANIMATIONS */
+      @keyframes navDrop { from { opacity:0; transform:translateY(-14px); } to { opacity:1; transform:translateY(0); } }
+      @keyframes cardIn { from { opacity:0; translate:0 26px; scale:.985; } to { opacity:1; translate:0 0; scale:1; } }
+      @keyframes itemIn { from { opacity:0; translate:0 12px; } to { opacity:1; translate:0 0; } }
+      @keyframes dividerGrow { from { transform:scaleX(0); } to { transform:scaleX(1); } }
+      nav { animation:navDrop .7s var(--ease) both; }
+      .card { animation:cardIn .9s var(--ease) .1s both; }
+      .check-circle { animation:pop .6s var(--ease) .2s both; }
+      h1 { animation:itemIn .8s var(--ease) .3s both; }
+      .sub { animation:itemIn .8s var(--ease) .38s both; }
+      .divider { transform-origin:center; animation:dividerGrow .8s var(--ease) .45s both; }
+      .lang-row { animation:itemIn .8s var(--ease) .52s both; }
+      #msg-en, #msg-ta { animation:itemIn .55s var(--ease) .58s both; }
+      .contact-box { animation:itemIn .8s var(--ease) .66s both; }
+      .back-btn { animation:itemIn .8s var(--ease) .74s both; }
+
+      /* MOBILE / LOW-POWER HARDENING */
+      html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
+      .lang-btn, .back-btn { touch-action:manipulation; -webkit-tap-highlight-color:rgba(138,98,37,.14); }
+      @media (max-width:768px) {
+        nav { background:rgba(250,245,236,.82); -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px); }
+        .card { background:rgba(255,255,255,.42); -webkit-backdrop-filter:blur(14px) saturate(150%); backdrop-filter:blur(14px) saturate(150%); }
+        .contact-box { background:rgba(255,255,255,.5); -webkit-backdrop-filter:none; backdrop-filter:none; }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        * { animation-duration:.001ms !important; animation-iteration-count:1 !important; transition-duration:.001ms !important; }
+      }
+
+      @media(max-width:580px) { .card{padding:38px 22px;} h1{font-size:2rem;} nav{padding:12px 20px;} }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <span class="logo"><img src="assets/img/logo-96.jpg" alt="Vix Draws World" width="42" height="42" /></span>
+      <span class="brand">Vix <em>Draws</em> World <em>x</em></span>
+    </nav>
+    <main class="wrap">
+      <div class="card">
+        <div class="check-circle">
+          <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
+        </div>
+        <h1>Thank <em>You</em></h1>
+        <p class="sub" id="card-sub">Order Received Successfully</p>
+        <div class="divider"></div>
+        <div class="lang-row">
+          <button class="lang-btn on" onclick="setLang('en',this)">English</button>
+          <button class="lang-btn" onclick="setLang('ta',this)">தமிழ்</button>
+        </div>
+        <div id="msg-en">
+          <p class="msg">Your portrait commission request has been received! 🎨</p>
+          <p class="msg">I will review your reference photo and get back to you within <strong>24–48 hours</strong>.</p>
+        </div>
+        <div id="msg-ta" style="display:none;">
+          <p class="msg">உங்கள் portrait commission request கிடைத்தது! 🎨</p>
+          <p class="msg">நான் உங்கள் reference photo பார்த்து <strong>24–48 மணி நேரத்தில்</strong> தொடர்பு கொள்வேன்.</p>
+        </div>
+        <div class="contact-box">
+          <p>&#128222; <a href="tel:8610493059">8610493059</a></p>
+          <p>&#128140; <a href="mailto:vixdrawsworldx@gmail.com">vixdrawsworldx@gmail.com</a></p>
+          <p>&#128247; <a href="https://www.instagram.com/vix_drawsworld_x___" target="_blank" rel="noopener">@vix_drawsworld_x___</a></p>
+          <p>&#128717; <a href="https://amzn.in/d/06IxRivB" target="_blank" rel="noopener noreferrer sponsored">Shop on Amazon</a></p>
+        </div>
+        <a href="index.html" class="back-btn">&larr; Back to Home</a>
+      </div>
+    </main>
+    <footer>
+      <p>&copy; 2025 Vix Draws World x &bull; All Rights Reserved &nbsp;&bull;&nbsp; <a href="https://amzn.in/d/06IxRivB" target="_blank" rel="noopener noreferrer sponsored">Shop on Amazon</a></p>
+    </footer>
+    <script>
+      function setLang(lang, btn) {
+        document.getElementById('msg-en').style.display = lang==='en' ? 'block' : 'none';
+        document.getElementById('msg-ta').style.display = lang==='ta' ? 'block' : 'none';
+        document.getElementById('card-sub').textContent = lang==='en' ? 'Order Received Successfully' : 'ஆர்டர் வெற்றிகரமாக கிடைத்தது';
+        document.querySelectorAll('.lang-btn').forEach(function(b){ b.classList.remove('on'); });
+        btn.classList.add('on');
+      }
+    </script>
+  </body>
+</html>
